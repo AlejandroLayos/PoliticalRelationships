@@ -3,25 +3,25 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `47526362710` · 2026-12-05T14:59:05Z
+- Ejecución: `47657590355` · 2026-12-06T15:06:46Z
 
 ## Fuentes que no aportaron
 
 ```
 ### congreso (código 1)
-{"fuente": "congreso", "params": "{'fecha_desde': datetime.date(2025, 1, 1), 'fecha_hasta': datetime.date(2025, 12, 31), 'max_paginas': None}", "event": "ingesta iniciada", "level": "info", "timestamp": "2026-12-05T13:43:44.928402Z"}
-{"detalle": "Client error '403 Forbidden' for url 'https://www.congreso.es/es/opendata/diputados'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403", "event": "congreso: la p\u00e1gina de datos abiertos no responde", "level": "warning", "timestamp": "2026-12-05T13:43:45.183311Z"}
-{"fuente": "congreso", "documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta terminada", "level": "info", "timestamp": "2026-12-05T13:43:45.183407Z"}
-{"documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta completada", "level": "info", "timestamp": "2026-12-05T13:43:45.183542Z"}
-{"errores": 0, "event": "la ingesta no produjo nada", "level": "error", "timestamp": "2026-12-05T13:43:45.183587Z"}
+{"fuente": "congreso", "params": "{'fecha_desde': datetime.date(2025, 1, 1), 'fecha_hasta': datetime.date(2025, 12, 31), 'max_paginas': None}", "event": "ingesta iniciada", "level": "info", "timestamp": "2026-12-06T13:55:10.756172Z"}
+{"detalle": "Client error '403 Forbidden' for url 'https://www.congreso.es/es/opendata/diputados'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403", "event": "congreso: la p\u00e1gina de datos abiertos no responde", "level": "warning", "timestamp": "2026-12-06T13:55:10.803435Z"}
+{"fuente": "congreso", "documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta terminada", "level": "info", "timestamp": "2026-12-06T13:55:10.803503Z"}
+{"documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta completada", "level": "info", "timestamp": "2026-12-06T13:55:10.803568Z"}
+{"errores": 0, "event": "la ingesta no produjo nada", "level": "error", "timestamp": "2026-12-06T13:55:10.803587Z"}
 
 ### senado (código 1)
-{"url": "https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=13", "detalle": "Client error '403 Forbidden' for url 'https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=13'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403", "event": "senado: fichero no disponible", "level": "warning", "timestamp": "2026-12-05T13:43:45.812572Z"}
-{"url": "https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=14", "detalle": "Client error '403 Forbidden' for url 'https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=14'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403", "event": "senado: fichero no disponible", "level": "warning", "timestamp": "2026-12-05T13:43:45.869376Z"}
-{"url": "https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=15", "detalle": "Client error '403 Forbidden' for url 'https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=15'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403", "event": "senado: fichero no disponible", "level": "warning", "timestamp": "2026-12-05T13:43:45.927642Z"}
-{"fuente": "senado", "documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta terminada", "level": "info", "timestamp": "2026-12-05T13:43:45.927798Z"}
-{"documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta completada", "level": "info", "timestamp": "2026-12-05T13:43:45.927969Z"}
-{"errores": 0, "event": "la ingesta no produjo nada", "level": "error", "timestamp": "2026-12-05T13:43:45.928028Z"}
+{"url": "https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=13", "detalle": "Client error '403 Forbidden' for url 'https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=13'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403", "event": "senado: fichero no disponible", "level": "warning", "timestamp": "2026-12-06T13:55:11.262640Z"}
+{"url": "https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=14", "detalle": "Client error '403 Forbidden' for url 'https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=14'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403", "event": "senado: fichero no disponible", "level": "warning", "timestamp": "2026-12-06T13:55:11.304166Z"}
+{"url": "https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=15", "detalle": "Client error '403 Forbidden' for url 'https://www.senado.es/web/ficopendataservlet?tipoFich=4&legis=15'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403", "event": "senado: fichero no disponible", "level": "warning", "timestamp": "2026-12-06T13:55:11.346651Z"}
+{"fuente": "senado", "documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta terminada", "level": "info", "timestamp": "2026-12-06T13:55:11.346743Z"}
+{"documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta completada", "level": "info", "timestamp": "2026-12-06T13:55:11.346851Z"}
+{"errores": 0, "event": "la ingesta no produjo nada", "level": "error", "timestamp": "2026-12-06T13:55:11.346874Z"}
 
 ```
 
@@ -29,19 +29,19 @@ Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 524 |
+| Base de Datos Nacional de Subvenciones | 532 |
 | Boletín Oficial del Estado | 2342 |
-| Comisión Nacional del Mercado de Valores | 204 |
+| Comisión Nacional del Mercado de Valores | 202 |
 | Congreso de los Diputados | **0 — no aportó** |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2854 |
+| Plataforma de Contratación del Sector Público | 2847 |
 | Senado | **0 — no aportó** |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 520
-- con comunidad: 3523
+- del Estado: 507
+- con comunidad: 3590
 - **sin clasificar: 186**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
@@ -67,12 +67,12 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 
 ## Cargos públicos (BOE, OCI, Congreso)
 
-- días del BOE en caché: 5484
+- días del BOE en caché: 5485
 - personas: 2508 · actos del BOE: 6109
 - actos del BOE leídos del 2011-12-17 al 2026-12-01
 - personas con algo de cada fuente: {'boe': 2342, 'oci': 166}
 - autorizaciones (OCI): 643
 - actividades declaradas (Congreso): 0
-- sociedades del mapa con un ex alto cargo autorizado: 24
+- sociedades del mapa con un ex alto cargo autorizado: 25
 - entidades del mapa con un diputado que declaró trabajar en ellas: 0
-- órganos del mapa con quién los dirigió: 48
+- órganos del mapa con quién los dirigió: 46
