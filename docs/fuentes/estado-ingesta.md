@@ -3,7 +3,7 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `49153305394` · 2026-12-13T20:47:20Z
+- Ejecución: `49397527110` · 2026-12-14T22:45:33Z
 
 Todas las fuentes respondieron.
 
@@ -11,20 +11,20 @@ Todas las fuentes respondieron.
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 524 |
+| Base de Datos Nacional de Subvenciones | 633 |
 | Boletín Oficial del Estado | 2342 |
-| Comisión Nacional del Mercado de Valores | 206 |
+| Comisión Nacional del Mercado de Valores | 207 |
 | Congreso de los Diputados | 1477 |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2855 |
+| Plataforma de Contratación del Sector Público | 2748 |
 | Senado | 28 |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 511
-- con comunidad: 3619
-- **sin clasificar: 182**
+- del Estado: 512
+- con comunidad: 3629
+- **sin clasificar: 181**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
 `ingest/sinapsis_ingest/territorio.py`):
@@ -49,12 +49,12 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 
 ## Cargos públicos (BOE, OCI, Congreso)
 
-- días del BOE en caché: 5492
+- días del BOE en caché: 5493
 - personas: 2891 · actos del BOE: 6109
 - actos del BOE leídos del 2011-12-17 al 2026-12-01
 - personas con algo de cada fuente: {'boe': 2342, 'congreso': 435, 'oci': 166}
 - autorizaciones (OCI): 643
 - actividades declaradas (Congreso): 1196
-- sociedades del mapa con un ex alto cargo autorizado: 20
-- entidades del mapa con un diputado que declaró trabajar en ellas: 12
-- órganos del mapa con quién los dirigió: 38
+- sociedades del mapa con un ex alto cargo autorizado: 19
+- entidades del mapa con un diputado que declaró trabajar en ellas: 11
+- órganos del mapa con quién los dirigió: 37
