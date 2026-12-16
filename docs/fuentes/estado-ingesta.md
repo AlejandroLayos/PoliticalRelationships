@@ -3,7 +3,7 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `49685707589` · 2026-12-16T02:02:49Z
+- Ejecución: `49834821575` · 2026-12-16T17:20:06Z
 
 Todas las fuentes respondieron.
 
@@ -11,19 +11,19 @@ Todas las fuentes respondieron.
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 525 |
+| Base de Datos Nacional de Subvenciones | 623 |
 | Boletín Oficial del Estado | 2342 |
-| Comisión Nacional del Mercado de Valores | 205 |
+| Comisión Nacional del Mercado de Valores | 206 |
 | Congreso de los Diputados | 1477 |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2855 |
+| Plataforma de Contratación del Sector Público | 2759 |
 | Senado | 28 |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 515
-- con comunidad: 3613
+- del Estado: 520
+- con comunidad: 3648
 - **sin clasificar: 178**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
@@ -55,6 +55,6 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 - personas con algo de cada fuente: {'boe': 2342, 'congreso': 435, 'oci': 166}
 - autorizaciones (OCI): 643
 - actividades declaradas (Congreso): 1196
-- sociedades del mapa con un ex alto cargo autorizado: 18
-- entidades del mapa con un diputado que declaró trabajar en ellas: 7
+- sociedades del mapa con un ex alto cargo autorizado: 19
+- entidades del mapa con un diputado que declaró trabajar en ellas: 9
 - órganos del mapa con quién los dirigió: 40
