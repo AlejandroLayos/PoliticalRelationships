@@ -3,7 +3,7 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `49834821575` · 2026-12-16T17:20:06Z
+- Ejecución: `50039594157` · 2026-12-17T12:39:33Z
 
 Todas las fuentes respondieron.
 
@@ -11,20 +11,20 @@ Todas las fuentes respondieron.
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 623 |
+| Base de Datos Nacional de Subvenciones | 692 |
 | Boletín Oficial del Estado | 2342 |
 | Comisión Nacional del Mercado de Valores | 206 |
 | Congreso de los Diputados | 1477 |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2759 |
+| Plataforma de Contratación del Sector Público | 2688 |
 | Senado | 28 |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 520
-- con comunidad: 3648
-- **sin clasificar: 178**
+- del Estado: 106
+- con comunidad: 1544
+- **sin clasificar: 141**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
 `ingest/sinapsis_ingest/territorio.py`):
@@ -32,9 +32,7 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 ```
 6 x Servicios de La Comarca de Pamplona S.A.
 4 x FUNDACION PUBLICA MIGUEL SERVET
-3 x Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL > ASEPEYO
 3 x IZFE - Sociedad Foral de Servicios Informáticos > IZFE - Sociedad Foral de Servicios Informáticos
-3 x Sector Público > COMUNIDADES Y CIUDADES AUTÓNOMAS > Castilla - La Mancha
 3 x Gestión de Centrales del Añarbe, S.A. > Gestión de Centrales del Añarbe, S.A.
 2 x ETS - Euskal Trenbide Sarea > Euskal Trenbide Sarea
 2 x ITELAZPI, S.A. > ITELAZPI, S.A.
@@ -45,16 +43,18 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 2 x Sociedad Fomento de San Sebastián > Sociedad Fomento de San Sebastián, S.A.
 2 x BSTK FUNDAZIOA > BSTK FUNDAZIOA
 2 x Bilbao Ekintza, E.P.E.L. > Bilbao Ekintza, E.P.E.L.
+2 x BIZKAIKOA EPEF > BIZKAIKOA EPEF
+1 x EuskoTrenbideak FFCC Vascos, S.A.U. > Eusko Trenbideak Ferrocarriles Vascos, S.A.
 ```
 
 ## Cargos públicos (BOE, OCI, Congreso)
 
-- días del BOE en caché: 5495
+- días del BOE en caché: 5496
 - personas: 2891 · actos del BOE: 6109
 - actos del BOE leídos del 2011-12-17 al 2026-12-01
 - personas con algo de cada fuente: {'boe': 2342, 'congreso': 435, 'oci': 166}
 - autorizaciones (OCI): 643
 - actividades declaradas (Congreso): 1196
-- sociedades del mapa con un ex alto cargo autorizado: 19
-- entidades del mapa con un diputado que declaró trabajar en ellas: 9
-- órganos del mapa con quién los dirigió: 40
+- sociedades del mapa con un ex alto cargo autorizado: 15
+- entidades del mapa con un diputado que declaró trabajar en ellas: 2
+- órganos del mapa con quién los dirigió: 12
