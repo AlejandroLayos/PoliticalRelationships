@@ -3,7 +3,7 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `50039594157` · 2026-12-17T12:39:33Z
+- Ejecución: `50279006151` · 2026-12-18T12:18:32Z
 
 Todas las fuentes respondieron.
 
@@ -11,20 +11,20 @@ Todas las fuentes respondieron.
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 692 |
+| Base de Datos Nacional de Subvenciones | 766 |
 | Boletín Oficial del Estado | 2342 |
-| Comisión Nacional del Mercado de Valores | 206 |
+| Comisión Nacional del Mercado de Valores | 205 |
 | Congreso de los Diputados | 1477 |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2688 |
+| Plataforma de Contratación del Sector Público | 2616 |
 | Senado | 28 |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 106
-- con comunidad: 1544
-- **sin clasificar: 141**
+- del Estado: 228
+- con comunidad: 1914
+- **sin clasificar: 152**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
 `ingest/sinapsis_ingest/territorio.py`):
@@ -38,23 +38,23 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 2 x ITELAZPI, S.A. > ITELAZPI, S.A.
 2 x LANTIK > LANTIK
 2 x Departamento de Universidad, Innovación y Transformación Digital
+2 x Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > MUTUAS DE ACCIDENTES DE TRABAJO COLABORADORAS DE LA SEGURIDAD SOCIAL > ASEPEYO
 2 x Aguas del Añarbe-Añarbeko Urak, S.A. > AGASA
 2 x Instituto Foral de Bienestar Social > Instituto Foral de Bienestar Social
 2 x Sociedad Fomento de San Sebastián > Sociedad Fomento de San Sebastián, S.A.
 2 x BSTK FUNDAZIOA > BSTK FUNDAZIOA
 2 x Bilbao Ekintza, E.P.E.L. > Bilbao Ekintza, E.P.E.L.
 2 x BIZKAIKOA EPEF > BIZKAIKOA EPEF
-1 x EuskoTrenbideak FFCC Vascos, S.A.U. > Eusko Trenbideak Ferrocarriles Vascos, S.A.
 ```
 
 ## Cargos públicos (BOE, OCI, Congreso)
 
-- días del BOE en caché: 5496
+- días del BOE en caché: 5497
 - personas: 2891 · actos del BOE: 6109
 - actos del BOE leídos del 2011-12-17 al 2026-12-01
 - personas con algo de cada fuente: {'boe': 2342, 'congreso': 435, 'oci': 166}
 - autorizaciones (OCI): 643
 - actividades declaradas (Congreso): 1196
 - sociedades del mapa con un ex alto cargo autorizado: 15
-- entidades del mapa con un diputado que declaró trabajar en ellas: 2
-- órganos del mapa con quién los dirigió: 12
+- entidades del mapa con un diputado que declaró trabajar en ellas: 3
+- órganos del mapa con quién los dirigió: 17
