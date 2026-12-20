@@ -3,47 +3,28 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `50475163531` · 2026-12-19T12:05:54Z
+- Ejecución: `50612825455` · 2026-12-20T11:45:46Z
 
-## Fuentes que no aportaron
-
-```
-### cnmv (código 1)
-{"url": "https://www.cnmv.es/portal/Consultas/derechosvoto/ps_ac_ini.aspx?nif=A20001020", "detalle": "Server disconnected without sending a response.", "event": "cnmv: p\u00e1gina no disponible", "level": "warning", "timestamp": "2026-12-19T10:52:29.308055Z"}
-{"url": "https://www.cnmv.es/portal/Consultas/derechosvoto/ps_ac_ini.aspx?nif=A28092583", "detalle": "Server disconnected without sending a response.", "event": "cnmv: p\u00e1gina no disponible", "level": "warning", "timestamp": "2026-12-19T10:53:29.067761Z"}
-{"url": "https://www.cnmv.es/portal/Consultas/derechosvoto/ps_ac_ini.aspx?nif=A28212264", "detalle": "Server disconnected without sending a response.", "event": "cnmv: p\u00e1gina no disponible", "level": "warning", "timestamp": "2026-12-19T10:54:29.297784Z"}
-{"fuente": "cnmv", "documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta terminada", "level": "info", "timestamp": "2026-12-19T10:54:29.298922Z"}
-{"documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta completada", "level": "info", "timestamp": "2026-12-19T10:54:29.299087Z"}
-{"errores": 0, "event": "la ingesta no produjo nada", "level": "error", "timestamp": "2026-12-19T10:54:29.299152Z"}
-
-### cnmv-consejos (código 1)
-{"url": "https://www.cnmv.es/portal/Consultas/derechosvoto/ps_ac_ini.aspx?nif=A84236934", "detalle": "Server disconnected without sending a response.", "event": "cnmv: p\u00e1gina no disponible", "level": "warning", "timestamp": "2026-12-19T11:53:50.368751Z"}
-{"nif": "A84236934", "event": "cnmv: la CNMV no reconoce el NIF", "level": "warning", "timestamp": "2026-12-19T11:53:50.368954Z"}
-{"desde": "A08000143", "event": "cnmv: tope de tiempo; quedan cotizadas sin leer", "level": "warning", "timestamp": "2026-12-19T11:53:50.368992Z"}
-{"fuente": "cnmv", "documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta terminada", "level": "info", "timestamp": "2026-12-19T11:53:50.369826Z"}
-{"documentos_nuevos": 0, "documentos_repetidos": 0, "entidades": 0, "aristas": 0, "registros_descartados": 0, "errores": 0, "event": "ingesta completada", "level": "info", "timestamp": "2026-12-19T11:53:50.369975Z"}
-{"errores": 0, "event": "la ingesta no produjo nada", "level": "error", "timestamp": "2026-12-19T11:53:50.370032Z"}
-
-```
+Todas las fuentes respondieron.
 
 ## Aporte al volcado
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 628 |
+| Base de Datos Nacional de Subvenciones | 627 |
 | Boletín Oficial del Estado | 2342 |
-| Comisión Nacional del Mercado de Valores | **0 — no aportó** |
+| Comisión Nacional del Mercado de Valores | 204 |
 | Congreso de los Diputados | 1477 |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2753 |
+| Plataforma de Contratación del Sector Público | 2755 |
 | Senado | 28 |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 404
-- con comunidad: 2647
-- **sin clasificar: 176**
+- del Estado: 513
+- con comunidad: 3592
+- **sin clasificar: 190**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
 `ingest/sinapsis_ingest/territorio.py`):
@@ -68,12 +49,12 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 
 ## Cargos públicos (BOE, OCI, Congreso)
 
-- días del BOE en caché: 5498
+- días del BOE en caché: 5499
 - personas: 2891 · actos del BOE: 6109
 - actos del BOE leídos del 2011-12-17 al 2026-12-01
 - personas con algo de cada fuente: {'boe': 2342, 'congreso': 435, 'oci': 166}
 - autorizaciones (OCI): 643
 - actividades declaradas (Congreso): 1196
-- sociedades del mapa con un ex alto cargo autorizado: 11
-- entidades del mapa con un diputado que declaró trabajar en ellas: 4
-- órganos del mapa con quién los dirigió: 32
+- sociedades del mapa con un ex alto cargo autorizado: 21
+- entidades del mapa con un diputado que declaró trabajar en ellas: 9
+- órganos del mapa con quién los dirigió: 40
