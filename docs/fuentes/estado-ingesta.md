@@ -3,7 +3,7 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `51939658616` · 2026-12-26T12:39:51Z
+- Ejecución: `52101192347` · 2026-12-27T13:00:54Z
 
 Todas las fuentes respondieron.
 
@@ -11,20 +11,20 @@ Todas las fuentes respondieron.
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 607 |
+| Base de Datos Nacional de Subvenciones | 583 |
 | Boletín Oficial del Estado | 2342 |
 | Comisión Nacional del Mercado de Valores | 203 |
 | Congreso de los Diputados | 1656 |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2774 |
+| Plataforma de Contratación del Sector Público | 2797 |
 | Senado | 28 |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 517
-- con comunidad: 3838
-- **sin clasificar: 208**
+- del Estado: 393
+- con comunidad: 2893
+- **sin clasificar: 194**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
 `ingest/sinapsis_ingest/territorio.py`):
@@ -41,15 +41,15 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 2 x LANTIK > LANTIK
 2 x Sector Público > OTRAS ENTIDADES DEL SECTOR PÚBLICO > UNIVERSIDADES > Universidad Nacional de Educación a Distancia
 2 x Patronato Municipal de Deportes de Donostia/San Sebastián > Patronato Municipal de Deportes de Donostia/San Sebastián
-2 x Aguas del Añarbe-Añarbeko Urak, S.A. > AGASA
 2 x BIZKAIKOA EPEF > BIZKAIKOA EPEF
+2 x Aguas del Añarbe-Añarbeko Urak, S.A. > AGASA
 2 x BIDEGI, S.A. > BIDEGI Agencia Guipuzcoana de Infraestructuras
 2 x ZUGAZTEL, M. P., S. A. > ZUGAZTEL, M. P., S. A.
 ```
 
 ## Cargos públicos (BOE, OCI, Congreso)
 
-- días del BOE en caché: 5505
+- días del BOE en caché: 5506
 - personas: 2508 · actos del BOE: 6109
 - actos del BOE leídos del 2011-12-17 al 2026-12-01
 - personas con algo de cada fuente: {'congreso': 52, 'boe': 2342, 'oci': 166}
@@ -57,4 +57,4 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 - actividades declaradas (Congreso): 0
 - sociedades del mapa con un ex alto cargo autorizado: 17
 - entidades del mapa con un diputado que declaró trabajar en ellas: 0
-- órganos del mapa con quién los dirigió: 37
+- órganos del mapa con quién los dirigió: 27
