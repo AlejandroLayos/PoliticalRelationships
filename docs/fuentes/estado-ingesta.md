@@ -3,7 +3,7 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `52101192347` · 2026-12-27T13:00:54Z
+- Ejecución: `52306572347` · 2026-12-28T15:10:46Z
 
 Todas las fuentes respondieron.
 
@@ -11,20 +11,20 @@ Todas las fuentes respondieron.
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 583 |
+| Base de Datos Nacional de Subvenciones | 536 |
 | Boletín Oficial del Estado | 2342 |
 | Comisión Nacional del Mercado de Valores | 203 |
 | Congreso de los Diputados | 1656 |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2797 |
+| Plataforma de Contratación del Sector Público | 2841 |
 | Senado | 28 |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 393
-- con comunidad: 2893
-- **sin clasificar: 194**
+- del Estado: 388
+- con comunidad: 2850
+- **sin clasificar: 193**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
 `ingest/sinapsis_ingest/territorio.py`):
@@ -49,7 +49,7 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 
 ## Cargos públicos (BOE, OCI, Congreso)
 
-- días del BOE en caché: 5506
+- días del BOE en caché: 5507
 - personas: 2508 · actos del BOE: 6109
 - actos del BOE leídos del 2011-12-17 al 2026-12-01
 - personas con algo de cada fuente: {'congreso': 52, 'boe': 2342, 'oci': 166}
