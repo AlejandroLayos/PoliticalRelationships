@@ -3,7 +3,7 @@
 Generado automáticamente por el workflow «Instantánea de datos».
 Dice qué fuentes respondieron y qué aportaron al mapa publicado.
 
-- Ejecución: `52525767765` · 2026-12-29T14:33:21Z
+- Ejecución: `52747340083` · 2026-12-30T13:47:52Z
 
 Todas las fuentes respondieron.
 
@@ -11,20 +11,20 @@ Todas las fuentes respondieron.
 
 | fuente | entidades en el mapa |
 | --- | ---: |
-| Base de Datos Nacional de Subvenciones | 529 |
+| Base de Datos Nacional de Subvenciones | 606 |
 | Boletín Oficial del Estado | 2342 |
-| Comisión Nacional del Mercado de Valores | 202 |
+| Comisión Nacional del Mercado de Valores | 203 |
 | Congreso de los Diputados | 1656 |
 | Oficina de Conflictos de Intereses | 341 |
-| Plataforma de Contratación del Sector Público | 2848 |
+| Plataforma de Contratación del Sector Público | 2774 |
 | Senado | 28 |
 | Tribunal de Cuentas | 629 |
 
 ## Territorio de los organismos
 
-- del Estado: 342
-- con comunidad: 2529
-- **sin clasificar: 189**
+- del Estado: 386
+- con comunidad: 2868
+- **sin clasificar: 196**
 
 Jerarquías más repetidas entre los sin clasificar (para afinar
 `ingest/sinapsis_ingest/territorio.py`):
@@ -32,8 +32,8 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 ```
 6 x Departamento de Economía y Hacienda
 4 x Departamento de Universidad, Innovación y Transformación Digital
-3 x Instituto Navarro de Tecnologías e Infraestructuras Agroalimentarias, S.A.
 3 x Departamento de Presidencia e Igualdad
+3 x Instituto Navarro de Tecnologías e Infraestructuras Agroalimentarias, S.A.
 3 x Gestión de Centrales del Añarbe, S.A. > Gestión de Centrales del Añarbe, S.A.
 2 x ETS - Euskal Trenbide Sarea > Euskal Trenbide Sarea
 2 x LANTIK > LANTIK
@@ -49,12 +49,12 @@ Jerarquías más repetidas entre los sin clasificar (para afinar
 
 ## Cargos públicos (BOE, OCI, Congreso)
 
-- días del BOE en caché: 5508
+- días del BOE en caché: 5509
 - personas: 2508 · actos del BOE: 6109
 - actos del BOE leídos del 2011-12-17 al 2026-12-01
-- personas con algo de cada fuente: {'boe': 2342, 'congreso': 52, 'oci': 166}
+- personas con algo de cada fuente: {'congreso': 52, 'boe': 2342, 'oci': 166}
 - autorizaciones (OCI): 643
 - actividades declaradas (Congreso): 0
-- sociedades del mapa con un ex alto cargo autorizado: 15
+- sociedades del mapa con un ex alto cargo autorizado: 17
 - entidades del mapa con un diputado que declaró trabajar en ellas: 0
-- órganos del mapa con quién los dirigió: 27
+- órganos del mapa con quién los dirigió: 30
